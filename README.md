@@ -1,30 +1,27 @@
-<div align="center">
+ <div align="center">
 
 # 👋 Hi, I'm Minhaj Ahmed Khan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=MINHAJ0336;Full+Stack+Developer;MERN+Stack+Developer;React.js+Developer;Node.js+Developer;PHP+Laravel+Developer;Building+Modern+Web+Applications" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=MINHAJ0336;Full+Stack+Developer;MERN+Stack+Developer;Mobile+Application+Developer;React+Native+Developer;Expo+Developer;PHP+Laravel+Developer;Building+Modern+Web+%26+Mobile+Apps" alt="Typing Animation" />
 
-### `MINHAJ0336` • Full Stack Developer • MERN Stack Developer
+### `MINHAJ0336` • Software Engineer • Full Stack & Mobile App Developer
 
 📍 **Hyderabad, Sindh, Pakistan**
 
-<br>
-
 <a href="https://github.com/MINHAJ0336">
-<img src="https://img.shields.io/badge/GitHub-MINHAJ0336-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-MINHAJ0336-181717?style=for-the-badge&logo=github" />
 </a>
-
 <a href="https://linkedin.com/in/minhaj-ahmed-khan-a6b662201">
-<img src="https://img.shields.io/badge/LinkedIn-Minhaj%20Ahmed%20Khan-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Minhaj%20Ahmed%20Khan-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
-
+<a href="https://portfolio336.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-New%20Portfolio-00C7B7?style=for-the-badge&logo=netlify" />
+</a>
 <a href="https://minhajahmedkhanportfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Live-00C7B7?style=for-the-badge&logo=netlify" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Previous%20Portfolio-00C7B7?style=for-the-badge&logo=netlify" />
 </a>
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=MINHAJ0336&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=MINHAJ0336&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
 </div>
 
@@ -38,24 +35,27 @@
 
 I'm **Minhaj Ahmed Khan**, professionally known online as **MINHAJ0336**.
 
-I'm a **Full Stack Developer** and **MERN Stack Developer** from **Hyderabad, Sindh, Pakistan**, focused on building modern, responsive and user-friendly web applications.
+I'm a **Full Stack Developer, MERN Stack Developer, and Mobile Application Developer** from **Hyderabad, Sindh, Pakistan**.
 
-I work with both frontend and backend technologies and continuously improve my skills by building real-world projects.
+I specialize in building modern, responsive and user-friendly web and mobile applications using JavaScript technologies.
+
+My development interests include frontend engineering, backend development, REST APIs, database management, and cross-platform mobile application development.
 
 ### 👨‍💻 Developer Identity
 
-|                         |                                    |
-| ----------------------- | ---------------------------------- |
-| 👤 **Name**             | Minhaj Ahmed Khan                  |
-| 🆔 **Developer ID**     | MINHAJ0336                         |
-| 💼 **Role**             | Full Stack Developer               |
-| ⚡ **Specialization**    | MERN Stack Developer               |
-| ⚛️ **Frontend**         | React.js, JavaScript, HTML5, CSS3  |
-| 🟢 **Backend**          | Node.js, Express.js                |
-| 🍃 **Database**         | MongoDB, MySQL                     |
-| 🐘 **Additional Stack** | PHP, Laravel                       |
-| 📍 **Location**         | Hyderabad, Sindh, Pakistan         |
-| 🎯 **Focus**            | Modern Web Application Development |
+| | |
+|---|---|
+| 👤 **Name** | Minhaj Ahmed Khan |
+| 🆔 **Developer ID** | MINHAJ0336 |
+| 💼 **Role** | Full Stack Developer |
+| ⚡ **Specialization** | MERN Stack Developer |
+| 📱 **Mobile Development** | React Native, Expo |
+| 🎨 **Frontend** | React.js, JavaScript, HTML5, CSS3 |
+| 🟢 **Backend** | Node.js, Express.js |
+| 🍃 **Database** | MongoDB, MySQL |
+| 🐘 **Additional Stack** | PHP, Laravel |
+| 📍 **Location** | Hyderabad, Sindh, Pakistan |
+| 🎯 **Focus** | Web & Mobile Application Development |
 
 ---
 
@@ -63,9 +63,19 @@ I work with both frontend and backend technologies and continuously improve my s
 
 ## 🛠️ Tech Stack
 
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,js,php" />
+
 ### 🎨 Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind,vite" />
+
+### 📱 Mobile Application Development
+
+<img src="https://skillicons.dev/icons?i=react,android" />
+
+**React Native • Expo • Cross-Platform Mobile App Development**
 
 ### ⚙️ Backend Development
 
@@ -92,20 +102,17 @@ I work with both frontend and backend technologies and continuously improve my s
 A modern food ordering web application with authentication, cart management, orders, protected routes, OTP password reset and admin dashboard.
 
 **Features**
+- 🔐 Authentication
+- 🛒 Shopping Cart
+- 📦 Order Management
+- 👨‍💼 Admin Dashboard
+- 🔑 OTP Password Reset
+- 🛡️ Protected Routes
+- 📱 Responsive UI
 
-* 🔐 Authentication
-* 🛒 Shopping Cart
-* 📦 Order Management
-* 👨‍💼 Admin Dashboard
-* 🔑 OTP Password Reset
-* 🛡️ Protected Routes
-* 📱 Responsive UI
+**Live:** https://minhajfoodwebsite.netlify.app/
 
-**Live:**
-https://minhajfoodwebsite.netlify.app/
-
-**Repository:**
-https://github.com/MINHAJ0336/React_Food_website
+**Repository:** https://github.com/MINHAJ0336/React_Food_website
 
 ---
 
@@ -115,11 +122,9 @@ https://github.com/MINHAJ0336/React_Food_website
 
 A modern responsive jewellery store interface with a clean product-focused design.
 
-**Live:**
-https://jewellery-mauve.vercel.app/
+**Live:** https://jewellery-mauve.vercel.app/
 
-**Repository:**
-https://github.com/MINHAJ0336/jewellery
+**Repository:** https://github.com/MINHAJ0336/jewellery
 
 ---
 
@@ -129,11 +134,9 @@ https://github.com/MINHAJ0336/jewellery
 
 Responsive hospital website designed with a clean and professional healthcare interface.
 
-**Live:**
-https://hospital-puce-sigma.vercel.app/
+**Live:** https://hospital-puce-sigma.vercel.app/
 
-**Repository:**
-https://github.com/MINHAJ0336/Hospital
+**Repository:** https://github.com/MINHAJ0336/Hospital
 
 ---
 
@@ -143,11 +146,9 @@ https://github.com/MINHAJ0336/Hospital
 
 Responsive business website created for an air-conditioning service company.
 
-**Live:**
-https://web1-smoky.vercel.app/
+**Live:** https://web1-smoky.vercel.app/
 
-**Repository:**
-https://github.com/MINHAJ0336/web1
+**Repository:** https://github.com/MINHAJ0336/web1
 
 ---
 
@@ -157,11 +158,11 @@ https://github.com/MINHAJ0336/web1
 
 Personal developer portfolio showcasing my skills, projects and development experience.
 
-**Live:**
-https://minhajahmedkhanportfolio.netlify.app/
+**New Portfolio:** https://portfolio336.netlify.app/
 
-**Repository:**
-https://github.com/MINHAJ0336/meportfolio
+**Previous Portfolio:** https://minhajahmedkhanportfolio.netlify.app/
+
+**Repository:** https://github.com/MINHAJ0336/meportfolio
 
 ---
 
@@ -213,6 +214,8 @@ https://github.com/MINHAJ0336/meportfolio
 
 ```text
 ⚛️ React.js
+📱 React Native
+🚀 Expo
 🟢 Node.js
 🚂 Express.js
 🍃 MongoDB
@@ -220,7 +223,7 @@ https://github.com/MINHAJ0336/meportfolio
 🔌 REST APIs
 ☁️ Cloud Services
 🎨 Responsive UI/UX
-🚀 Full Stack Development
+📲 Cross-Platform Mobile Applications
 🐙 Git & GitHub
 ```
 
@@ -234,7 +237,7 @@ https://github.com/MINHAJ0336/meportfolio
 
 <br><br>
 
-**React.js • Next.js • Node.js • Express.js • MongoDB • TypeScript**
+**React.js • Next.js • Node.js • Express.js • MongoDB • TypeScript • React Native • Expo**
 
 </div>
 
@@ -262,7 +265,7 @@ https://github.com/MINHAJ0336/meportfolio
 <img src="https://img.shields.io/badge/LinkedIn-Minhaj%20Ahmed%20Khan-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="https://minhajahmedkhanportfolio.netlify.app/">
+<a href="https://portfolio336.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=netlify" />
 </a>
 
@@ -283,6 +286,12 @@ https://github.com/MINHAJ0336/meportfolio
 **MINHAJ0336 MERN Stack Developer**
 
 **Minhaj Ahmed Khan React.js Developer**
+
+**Minhaj Ahmed Khan React Native Developer**
+
+**Minhaj Ahmed Khan Mobile Application Developer**
+
+**Minhaj Ahmed Khan Expo Developer**
 
 **Minhaj Ahmed Khan Web Developer**
 
